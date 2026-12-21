@@ -173,7 +173,10 @@ def fetch_bms(event_code, date_code, region_code, region_slug,
                             params=params, timeout=15)
         if resp.status_code == 200:
             return resp.json()
-        print(f"  HTTP {resp.status_code}")
+
+        print(f"HTTP {resp.status_code}")
+        print(f"Content-Type: {resp.headers.get('Content-Type')}")
+        print(f"Response body: {resp.text[:1000]}")
     except requests.RequestException as e:
         print(f"  Request failed: {e}")
     return None
