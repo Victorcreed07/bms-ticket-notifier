@@ -1,8 +1,6 @@
 name: BMS Ticket Checker
 
 on:
-  schedule:
-    - cron: '7,37 * * * *'
   workflow_dispatch:
 jobs:
   check-tickets:
