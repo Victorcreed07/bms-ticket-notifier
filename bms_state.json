@@ -1,5 +1,29 @@
 {
   "shows": {
+    "PVPZ|42867|20261224|ELITE": {
+      "venue": "PVR: Palazzo, The Nexus Vijaya Mall",
+      "time": "04:40 PM",
+      "date": "20261224",
+      "cat": "ELITE",
+      "price": "508.34",
+      "status": "2"
+    },
+    "PVPZ|42868|20261224|ELITE": {
+      "venue": "PVR: Palazzo, The Nexus Vijaya Mall",
+      "time": "08:00 PM",
+      "date": "20261224",
+      "cat": "ELITE",
+      "price": "508.34",
+      "status": "2"
+    },
+    "PVPZ|42869|20261224|ELITE": {
+      "venue": "PVR: Palazzo, The Nexus Vijaya Mall",
+      "time": "11:20 PM",
+      "date": "20261224",
+      "cat": "ELITE",
+      "price": "508.34",
+      "status": "2"
+    },
     "INPR|71369|20261224|ELITE": {
       "venue": "INOX: LUXE Phoenix Market City, Velachery",
       "time": "04:15 PM",
@@ -26,12 +50,12 @@
     }
   },
   "dates": {
-    "20261223": "AVAILABLE",
-    "20261224": "AVAILABLE",
-    "20261225": "BOOKABLE",
+    "20261224": "BOOKABLE",
+    "20261225": "AVAILABLE",
     "20261226": "AVAILABLE",
-    "20261227": "NOT_OPEN",
+    "20261227": "AVAILABLE",
     "20261228": "NOT_OPEN",
-    "20261229": "NOT_OPEN"
+    "20261229": "NOT_OPEN",
+    "20261230": "NOT_OPEN"
   }
 }
